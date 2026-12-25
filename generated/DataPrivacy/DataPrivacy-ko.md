@@ -1,7 +1,7 @@
 ---
 layout: page
 title: 개인정보 처리방침
-subtitle: 시행일: 2026년 10월 11일
+subtitle: "시행일: 2026년 10월 11일"
 permalink: /meditate_app_data_privacy/
 share-title: 앱 개인정보 처리방침 | 명상 & 호흡 운동 (Garmin)
 share-description: Garmin 시계용 명상 & 호흡 운동 앱의 개인정보 처리방침 (수집하는 데이터, 이용 목적, 보유 기간 및 이용자의 권리).

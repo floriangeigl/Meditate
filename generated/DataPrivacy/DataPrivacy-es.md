@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Política de privacidad de datos
-subtitle: Fecha de entrada en vigor: 11 de octubre de 2026
+subtitle: "Fecha de entrada en vigor: 11 de octubre de 2026"
 permalink: /meditate_app_data_privacy/
 share-title: Política de privacidad de datos de la aplicación | Meditación & Ejercicios de respiración (Garmin)
 share-description: Política de privacidad de la aplicación Meditación & Ejercicios de respiración para relojes Garmin (datos recopilados, uso, conservación y tus derechos).

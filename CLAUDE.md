@@ -376,6 +376,11 @@ between digits `-`, any other mid-line dash ` - `. Ukrainian spells words with a
 (м'яко), which the model writes as U+2019, and that alone failed the uk guide. A dash opening a line
 stays rejected, since `- ` would make it a bullet. The English sources are linted, never fixed.
 
+**Quote a front matter value that holds `: `** (`subtitle: "Effective Date: ..."`). Unquoted it is
+invalid YAML: Jekyll drops the whole front matter without failing the build, `permalink` included,
+and the page is a 404. That took the English, es, fr, ko and uk privacy policy offline from 2026-10
+to 2026-12. The same check rejects it.
+
 ### Translations run on a published release, changed files only
 
 `.github/workflows/translate-content.yml` fires on **`release: published`** — a GitHub release,
