@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Data Privacy Policy
-subtitle: Effective Date: 11th Oct 2026
+subtitle: "Effective Date: 11th Oct 2026"
 permalink: /meditate_app_data_privacy/
 share-title: App Data Privacy Policy | Meditation & Breathwork (Garmin)
 share-description: Privacy policy for the Meditation & Breathwork Garmin watch app (data collected, usage, retention, and your rights).

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Politique de confidentialité des données
-subtitle: Date d'entrée en vigueur : 11 octobre 2026
+subtitle: "Date d'entrée en vigueur : 11 octobre 2026"
 permalink: /meditate_app_data_privacy/
 share-title: Politique de confidentialité de l'application | Méditation & Respiration (Garmin)
 share-description: Politique de confidentialité de l'application Méditation & Respiration pour montres Garmin (données collectées, utilisation, conservation et tes droits).

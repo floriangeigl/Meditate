@@ -207,8 +207,16 @@ def length_problems(path, text):
     return []
 
 
+def front_matter_problems(text):
+    # an unquoted ": " is invalid yaml, jekyll then drops the permalink and the page is a 404
+    block = re.match(r"---\n(.*?)\n---(?:\n|$)", text, re.S)
+    lines = block.group(1).split("\n") if block else []
+    return ["front matter '%s' needs quotes, it holds ': '" % line.split(":")[0]
+            for line in lines if re.match(r"[\w-]+:\s+[^\s\"'].*:(\s|$)", line)]
+
+
 def style_problems(path, text):
-    problems = []
+    problems = front_matter_problems(text)
     # the store mangles these, the other texts follow suit
     found = sorted(set(re.findall("[–—―‘’]", text)))
     if found:
